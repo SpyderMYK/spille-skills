@@ -18,7 +18,7 @@ search recipes.
 ## Install
 
 ```
-/plugin marketplace add YOUR-GITHUB-USERNAME/spille-skills
+/plugin marketplace add SpyderMYK/spille-skills
 /plugin install docs-first-research@spille-skills
 /reload-plugins
 ```
