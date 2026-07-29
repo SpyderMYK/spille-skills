@@ -1,0 +1,8 @@
+{
+  "name": "docs-first-research",
+  "description": "Check current Anthropic docs and GitHub before answering questions about Claude Code, Cowork, the API, skills, plugins, MCP, hooks, or settings.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mike Spille"
+  }
+}
